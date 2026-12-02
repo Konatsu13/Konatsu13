@@ -1,4 +1,4 @@
-h1 align="center">FATHAN ATHAYA DIMYATI</h1>
+<h1 align="center"></h1>
 <p align="center">
   🎓 Vocational High School Student
 </p>
